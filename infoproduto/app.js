@@ -16,7 +16,7 @@
     els.forEach(function (el) { io.observe(el); });
   }
 
-  var hdr = d.getElementById('topo');
+  var hdr = d.querySelector('header.hdr');
   var onScroll = function () { hdr.classList.toggle('scrolled', window.scrollY > 8); };
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();

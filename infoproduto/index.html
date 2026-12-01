@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caixa Redondo: curso de finanças para autônomos de renda irregular</title>
 <meta name="description" content="Curso online em 6 módulos para autônomos e MEIs de renda irregular: salário fixo pago por você, reserva para meses fracos e calendário de impostos. Projeto de demonstração.">
-<meta name="theme-color" content="#0a0c0b">
+<meta name="theme-color" content="#111525">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -18,10 +18,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gráfico de barras de renda irregular com uma linha de salário fixo e o nome Caixa Redondo">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../demo-disclaimer.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,7 +47,7 @@
 }
 </script>
 </head>
-<body>
+<body id="topo">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -59,7 +60,7 @@
   </defs>
 </svg>
 
-<header class="hdr" id="topo">
+<header class="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="#topo" aria-label="Caixa Redondo, início">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="var(--lime)"/></svg>
@@ -76,6 +77,8 @@
 </header>
 
 <main id="conteudo">
+<div class="portfolio-return"><div class="wrap"><span>Projeto conceitual · Demonstração</span><a href="../">Voltar ao portfólio</a></div></div>
+<details class="mobile-nav"><summary>Navegar pela página</summary><div class="mobile-links"><a href="#metodo">Método</a><a href="#dentro">Dentro do curso</a><a href="#oferta">Preço</a><a href="#faq">Dúvidas</a></div></details>
 
 <!-- HERO -->
 <section class="hero" aria-labelledby="h-hero">
@@ -83,7 +86,7 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow reveal">Finanças para autônomos de renda irregular</p>
-      <h1 id="h-hero" class="reveal" style="--d:.08s">Todo mês cai um valor diferente. <em>Seu salário não precisa ser.</em></h1>
+      <h1 id="h-hero" class="reveal" style="--d:.08s">Renda variável.<br><em>Vida no controle.</em></h1>
       <p class="lead reveal" style="--d:.16s">O Caixa Redondo ensina, em 31 aulas curtas e 5 planilhas prontas, a pagar a si mesmo um valor fixo, guardar nos meses bons para cobrir os fracos e separar o imposto antes de gastar.</p>
       <div class="cta-row reveal" style="--d:.24s">
         <a class="btn btn-lg" href="#oferta">Quero entrar no Caixa Redondo <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -585,9 +588,15 @@
         <a href="#metodo">Método</a><a href="#dentro">Dentro do curso</a><a href="#oferta">Preço</a><a href="#faq">Dúvidas</a>
       </nav>
     </div>
-    <p class="demo"><strong>Projeto de demonstração, produto fictício.</strong> A empresa, a instrutora, os depoimentos, o e-mail e os preços foram inventados para mostrar um modelo de página de vendas. Nenhuma compra é processada.</p>
-    <p class="legal">O Caixa Redondo é conteúdo educacional e não substitui orientação financeira, contábil ou jurídica personalizada. O curso não promete aumento de renda: os resultados variam conforme a situação e a dedicação de cada pessoa. Cálculos e valores das telas são exemplos.</p>
-    <p class="legal">Oficina Caixa Redondo Educação (empresa fictícia) &middot; contato@caixaredondo.example</p>
+    <aside class="demo-disclaimer" aria-labelledby="demo-notice-title">
+      <div>
+        <h2 id="demo-notice-title">Aviso de demonstração</h2>
+        <p>Este site é um estudo conceitual desenvolvido exclusivamente para fins de portfólio e demonstração de design e desenvolvimento web. As marcas, organizações, pessoas, contatos, valores, dados e depoimentos apresentados são fictícios ou ilustrativos e não representam clientes, resultados ou ofertas reais.</p>
+        <p>O curso, as ofertas e os exemplos financeiros são simulados. Nenhuma compra é processada e o conteúdo não substitui orientação financeira, contábil ou jurídica individualizada.</p>
+      </div>
+      <a class="demo-return-link" href="../">Voltar ao portfólio</a>
+    </aside>
+    <p class="demo-copyright">&copy; 2026 · Estudo conceitual de portfólio.</p>
   </div>
 </footer>
 
@@ -597,5 +606,7 @@
 </div>
 
 <script src="app.js" defer></script>
+<script>document.querySelectorAll(".mobile-links a").forEach(a=>a.addEventListener("click",()=>a.closest("details").removeAttribute("open")));</script>
+<script src="../anchor-navigation.js" defer></script>
 </body>
 </html>

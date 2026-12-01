@@ -1,0 +1,29 @@
+/* Identidade editorial e aviso comum às demonstrações do portfólio. */
+footer .demo-disclaimer{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+  gap:clamp(20px,4vw,52px);margin-top:clamp(26px,4vw,44px);
+  padding:clamp(20px,3vw,32px);border:1px solid #ffffff35;
+  border-radius:8px;background:#ffffff08;color:#e2e6e1;
+  font-size:.9rem;line-height:1.65;
+}
+footer .demo-disclaimer h2{
+  margin:0 0 .7rem;color:#fff;font:700 1.05rem/1.3 var(--sans,system-ui,sans-serif);
+  text-transform:none;letter-spacing:0;
+}
+footer .demo-disclaimer p{margin:0;color:#e2e6e1;max-width:92ch}
+footer .demo-disclaimer p+p{margin-top:.55rem}
+footer .demo-disclaimer .demo-credits{color:#bdc6be;font-size:.81rem}
+footer .demo-return-link{
+  display:inline-flex;justify-content:center;align-items:center;text-align:center;
+  color:#fff;border:1px solid #ffffff7a;border-radius:5px;min-height:44px;
+  padding:.7rem 1.1rem;font-weight:700;text-decoration:none;white-space:nowrap;
+  transition:background .2s,color .2s,border-color .2s;
+}
+footer .demo-return-link:hover{background:#fff;color:var(--ink,#182820);border-color:#fff;text-decoration:none}
+footer .demo-return-link:focus-visible{outline:3px solid #fff;outline-offset:4px}
+footer .demo-copyright{font-size:.8rem;line-height:1.5;color:#bdc6be;margin:18px 0 0}
+@media(max-width:760px){
+  footer .demo-disclaimer{grid-template-columns:minmax(0,1fr);gap:16px}
+  footer .demo-return-link{justify-self:start;white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){footer .demo-return-link{transition:none}}
