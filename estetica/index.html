@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Alva Estética e Odontologia | Cuidado que aparece no sorriso e na pele</title>
+<meta name="description" content="Clínica de estética facial e odontologia com atendimento acolhedor e planejamento individual. Clareamento, limpeza de pele, harmonização e mais. Agende sua avaliação. (Site de demonstração, empresa fictícia.)">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4d4a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Casa Alva Estética e Odontologia | Agende sua avaliação">
+<meta property="og:description" content="Sorriso e pele cuidados com planejamento individual, produtos de qualidade e atendimento sem pressa.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f3d9cf'/%3E%3Cpath d='M32 14c9 8 14 14 14 22a14 14 0 0 1-28 0c0-8 5-14 14-22z' fill='%231f4d4a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fbf5ef; --sand:#f4e7dd; --blush:#f3d9cf; --teal:#1f4d4a; --teal-2:#2c6762; --mint:#dcebe5;
+  --ink:#27312f; --muted:#556360; --cta:#b0432b; --cta-d:#8f3420; --line:#e8d9cc;
+  --serif:'Fraunces',Georgia,serif; --sans:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --max:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:min(var(--max),100% - 2.5rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--cta);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--teal);color:#fff;padding:.75rem 1rem;z-index:100}
+.skip:focus{left:0}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:500;color:var(--teal);background:var(--mint);padding:.35rem .9rem;border-radius:99px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.1rem;padding:.8rem 1.6rem;border-radius:99px;font-family:var(--sans);font-weight:500;font-size:1rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn-cta{background:var(--cta);color:#fff}
+.btn-cta:hover{background:var(--cta-d);transform:translateY(-2px);box-shadow:0 12px 24px -12px var(--cta)}
+.btn-line{border-color:var(--teal);color:var(--teal)}
+.btn-line:hover{background:var(--teal);color:#fff}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,245,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4.2rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--serif);font-size:1.35rem;color:var(--teal)}
+.brand svg{width:2rem;height:2rem}
+.brand span small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:-.15rem}
+.nav{display:none;gap:1.8rem}
+.nav a{text-decoration:none;font-size:.97rem;color:var(--muted);transition:color .2s}
+.nav a:hover{color:var(--teal)}
+header.top .btn{min-height:2.6rem;padding:.5rem 1.2rem;font-size:.93rem}
+.hero{padding:3rem 0 4rem;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,9vw,4.6rem);color:var(--teal);margin:1.1rem 0 1.2rem}
+.hero h1 em{font-style:italic;color:var(--cta)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 1.6rem}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-size:.92rem;color:var(--muted);padding:0;margin:0;list-style:none}
+.badges li{display:flex;gap:.45rem;align-items:center}
+.badges svg{width:1.1rem;height:1.1rem;color:var(--teal-2)}
+.art{position:relative;aspect-ratio:1/1;max-width:30rem;width:100%;margin-inline:auto}
+.art svg{width:100%;height:100%;display:block}
+.float{position:absolute;background:#fff;border-radius:1rem;padding:.7rem 1rem;box-shadow:0 14px 30px -14px rgba(31,77,74,.4);font-size:.9rem;display:flex;gap:.6rem;align-items:center}
+.float b{display:block;font-family:var(--serif);font-weight:500;color:var(--teal);font-size:1.15rem;line-height:1}
+.float span{color:var(--muted);font-size:.8rem;line-height:1.2}
+.float>div{white-space:nowrap}
+.f1{left:-.2rem;bottom:14%}
+.f2{right:-.2rem;top:12%}
+section{padding:4.2rem 0}
+.sec-head{max-width:38rem;margin-bottom:2.6rem}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head h2{font-size:clamp(1.9rem,6vw,3rem);color:var(--teal);margin:.9rem 0 .9rem}
+.sec-head p{color:var(--muted)}
+.cards{display:grid;gap:1.1rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:1.4rem;padding:1.7rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 34px -22px rgba(31,77,74,.5);border-color:var(--teal-2)}
+.ic{width:3.2rem;height:3.2rem;border-radius:1rem;background:var(--mint);color:var(--teal);display:grid;place-items:center;margin-bottom:1.1rem}
+.ic svg{width:1.6rem;height:1.6rem}
+.card:nth-child(even) .ic{background:var(--blush)}
+.card h3{font-size:1.4rem;margin-bottom:.5rem;color:var(--teal)}
+.card p{color:var(--muted);font-size:1rem}
+.card .tag{display:inline-block;margin-top:1rem;font-size:.85rem;font-weight:500;color:var(--cta-d)}
+.ba{background:var(--sand)}
+.ba .wrap{display:grid;gap:2.5rem;align-items:center}
+.cmp{position:relative;border-radius:1.6rem;overflow:hidden;aspect-ratio:4/3;background:#ddd;box-shadow:0 30px 50px -30px rgba(31,77,74,.6);touch-action:pan-y;user-select:none}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cmp .after-wrap{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;min-height:0}
+.cmp .handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.cmp .handle::after{content:"";position:absolute;top:50%;left:50%;width:2.8rem;height:2.8rem;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 6px 16px rgba(0,0,0,.25);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f4d4a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 7-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E");background-size:60%;background-repeat:no-repeat;background-position:center}
+.cmp:focus-within .handle::after{outline:3px solid var(--cta);outline-offset:3px}
+.cmp .lbl{position:absolute;top:.9rem;padding:.25rem .8rem;border-radius:99px;font-size:.78rem;font-weight:600;background:rgba(255,255,255,.92);color:var(--teal);pointer-events:none}
+.lbl.l{left:.9rem}.lbl.r{right:.9rem}
+.note{font-size:.85rem;color:var(--muted);margin-top:.9rem}
+.ba h2{font-size:clamp(1.9rem,6vw,2.8rem);color:var(--teal);margin:.9rem 0 1rem}
+.ba ul{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.8rem}
+.ba li{display:flex;gap:.7rem}
+.ba li svg{flex:none;width:1.3rem;height:1.3rem;color:var(--cta);margin-top:.25rem}
+.process{counter-reset:p;display:grid;gap:1rem;list-style:none;padding:0;margin:0}
+.process li{counter-increment:p;display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:1.2rem;padding:1.3rem}
+.process li::before{content:counter(p);font-family:var(--serif);font-size:1.5rem;color:#fff;background:var(--teal);width:2.8rem;height:2.8rem;border-radius:50%;display:grid;place-items:center}
+.process h3{font-size:1.25rem;color:var(--teal);margin-bottom:.2rem}
+.process p{color:var(--muted);font-size:.98rem}
+.book{background:var(--teal);color:#e6f0ec;border-radius:2rem 2rem 0 0}
+.book .wrap{display:grid;gap:2.5rem}
+.book h2{font-size:clamp(1.9rem,6vw,3rem);color:#fff;margin:.9rem 0 1rem}
+.book .kicker{background:rgba(255,255,255,.14);color:#e6f0ec}
+.book .perks{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;gap:.8rem}
+.book .perks li{display:flex;gap:.7rem}
+.book .perks svg{flex:none;width:1.3rem;height:1.3rem;color:#f3d9cf;margin-top:.25rem}
+form{background:var(--cream);color:var(--ink);padding:1.7rem;border-radius:1.6rem;display:grid;gap:1.05rem}
+label{display:grid;gap:.4rem;font-weight:500;font-size:.93rem}
+input,select,textarea{font:inherit;color:var(--ink);background:#fff;border:1.5px solid #8f9c98;border-radius:.8rem;padding:.75rem .9rem;width:100%;min-height:2.95rem;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(176,67,43,.35)}
+.two{display:grid;gap:1.05rem}
+.small{font-size:.82rem;color:var(--muted)}
+#ok{display:none;background:var(--mint);border-radius:.8rem;padding:.9rem 1rem;color:#12413a;font-size:.95rem}
+#ok.show{display:block}
+footer.site{background:#173b38;color:#b9cfca;padding:2rem 0;font-size:.86rem}
+footer.site .wrap{display:grid;gap:.5rem}
+footer.site a{color:#f3d9cf}
+@media (min-width:700px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+  .process{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:960px){
+  .nav{display:flex}
+  .hero{padding:5rem 0 6rem}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;gap:4rem}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .ba .wrap{grid-template-columns:1.1fr .9fr;gap:4.5rem}
+  .book .wrap{grid-template-columns:1fr 1fr;gap:4.5rem;align-items:start}
+  section{padding:6rem 0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero .wrap>*{animation:up .8s both}
+  .hero .wrap>*:nth-child(2){animation-delay:.15s}
+  .blob{animation:float 9s ease-in-out infinite alternate;transform-origin:center}
+  @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes float{to{transform:translateY(-8px) rotate(2deg)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Casa Alva, início">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#f3d9cf"/><path d="M32 12c10 8 15 15 15 23a15 15 0 0 1-30 0c0-8 5-15 15-23z" fill="#1f4d4a"/><path d="M32 30c5 4 7 7 7 11a7 7 0 0 1-14 0c0-4 2-7 7-11z" fill="#fbf5ef"/></svg>
+      <span>Casa Alva<small>Estética e Odontologia</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal"><a href="#servicos">Serviços</a><a href="#resultados">Resultados</a><a href="#como">Como funciona</a><a href="#agendar">Agendamento</a></nav>
+    <a class="btn btn-cta" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio" style="padding-bottom:4rem">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Avaliação inicial com planejamento personalizado</span>
+      <h1>Seu sorriso e sua pele, <em>cuidados</em> sem pressa.</h1>
+      <p class="lead">Aqui ninguém empurra procedimento. Primeiro a gente escuta, avalia e monta um plano só seu, com etapas, prazos e valores combinados antes de começar.</p>
+      <div class="cta-row">
+        <a class="btn btn-cta" href="#agendar">Agendar minha avaliação</a>
+        <a class="btn btn-line" href="#servicos">Conhecer os serviços</a>
+      </div>
+      <ul class="badges">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Profissionais com registro no conselho</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Materiais esterilizados e rastreáveis</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Parcelamento no cartão</li>
+      </ul>
+    </div>
+    <div class="art" role="img" aria-label="Ilustração abstrata de formas orgânicas em tons de verde e rosa">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d9cf"/><stop offset="1" stop-color="#e9b9a8"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1f4d4a"/><stop offset="1" stop-color="#3d8079"/></linearGradient>
+        </defs>
+        <path class="blob" d="M70 190c-20-70 40-140 120-150s150 40 160 120-30 150-110 175S90 260 70 190z" fill="url(#g1)"/>
+        <path d="M120 215c-10-50 25-95 80-100s100 30 100 85-40 100-95 100-75-35-85-85z" fill="url(#g2)"/>
+        <path d="M205 135c30 25 45 45 45 70a45 45 0 0 1-90 0c0-25 15-45 45-70z" fill="#fbf5ef"/>
+        <circle cx="318" cy="92" r="16" fill="#dcebe5"/><circle cx="82" cy="320" r="11" fill="#f3d9cf"/><circle cx="345" cy="300" r="7" fill="#1f4d4a"/>
+      </svg>
+      <div class="float f2"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f4d4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><div><b>4,9 de 5</b><span>nota de exemplo</span></div></div>
+      <div class="float f1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0432b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg><div><b>Atendimento</b><span>sem fila e sem pressa</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" aria-labelledby="t-serv" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">Nossos serviços</span>
+      <h2 id="t-serv">Estética e odontologia no mesmo lugar</h2>
+      <p>Quem cuida do sorriso e da pele na mesma clínica consegue planejar o resultado inteiro, e com menos idas e vindas.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8zM18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg></div><h3>Clareamento dental</h3><p>Técnica de consultório ou caseira supervisionada, com proteção da gengiva e controle da sensibilidade.</p><span class="tag">Sessão a partir de 1h</span></article>
+      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 3 8 7 8 11a8 8 0 0 1-16 0c0-4 3-8 8-11z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg></div><h3>Limpeza de pele profunda</h3><p>Higienização, extração delicada e máscara calmante, ajustadas ao seu tipo de pele.</p><span class="tag">Sessão de 75 min</span></article>
+      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4c-2 0-3 2-3 4 0 4 2 6 2 10 0 2 1 3 2 3s1.5-3 3-3 2 3 3 3 2-1 2-3c0-4 2-6 2-10 0-2-1-4-3-4-2 0-2 1-4 1S9 4 7 4z"/></svg></div><h3>Lentes e facetas</h3><p>Planejamento digital do sorriso para você aprovar o desenho antes de qualquer desgaste.</p><span class="tag">Simulação inclusa</span></article>
+      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/></svg></div><h3>Harmonização facial</h3><p>Resultado natural: realçamos o que já é seu, sem exageros. Indicação só após avaliação.</p><span class="tag">Avaliação gratuita</span></article>
+      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v8H4zM8 8v8M12 8v8M16 8v8"/></svg></div><h3>Alinhadores invisíveis</h3><p>Tratamento ortodôntico discreto, com acompanhamento mensal e previsão de término.</p><span class="tag">Parcelas sem juros</span></article>
+      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></div><h3>Odontologia preventiva</h3><p>Check-up, profilaxia e orientação de higiene. Cuidar antes sai mais barato do que tratar depois.</p><span class="tag">Retorno a cada 6 meses</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="ba" id="resultados" aria-labelledby="t-ba">
+  <div class="wrap">
+    <div>
+      <div class="cmp" id="cmp">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustração do antes: sorriso com tom amarelado">
+          <rect width="400" height="300" fill="#e7d8c8"/><ellipse cx="200" cy="170" rx="150" ry="95" fill="#c9806f"/><path d="M85 150c30-30 200-30 230 0 0 55-40 85-115 85S85 205 85 150z" fill="#d9c27a"/>
+          <g stroke="#b79e55" stroke-width="3" fill="none"><path d="M133 135v85M166 128v100M200 126v108M234 128v100M267 135v85"/></g>
+        </svg>
+        <div class="after-wrap" id="after">
+          <svg viewBox="0 0 400 300" role="img" aria-label="Ilustração do depois: sorriso com tom claro">
+            <rect width="400" height="300" fill="#f6ebe0"/><ellipse cx="200" cy="170" rx="150" ry="95" fill="#d98b7a"/><path d="M85 150c30-30 200-30 230 0 0 55-40 85-115 85S85 205 85 150z" fill="#fffdf8"/>
+            <g stroke="#e3dccf" stroke-width="3" fill="none"><path d="M133 135v85M166 128v100M200 126v108M234 128v100M267 135v85"/></g>
+          </svg>
+        </div>
+        <span class="lbl l">Antes</span><span class="lbl r">Depois</span>
+        <div class="handle" id="handle"></div>
+        <input type="range" id="rng" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois (ilustração)">
+      </div>
+      <p class="note">Ilustração meramente ilustrativa, sem fotos de pacientes. Resultados variam de pessoa para pessoa e dependem de avaliação profissional.</p>
+    </div>
+    <div>
+      <span class="kicker">Resultados</span>
+      <h2 id="t-ba">Mostramos o que é possível, e o que não é.</h2>
+      <p style="color:var(--muted)">Nada de promessa milagrosa. Na avaliação você vê simulações e entende o que é realista para o seu caso. Se não for indicado, a gente conta.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fotos de acompanhamento só com a sua autorização por escrito</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Plano com etapas, prazos e valores antes de iniciar</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Retorno de revisão incluso nos primeiros 30 dias</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="como" aria-labelledby="t-como">
+  <div class="wrap">
+    <div class="sec-head center"><span class="kicker">Como funciona</span><h2 id="t-como">Do primeiro contato ao resultado</h2></div>
+    <ol class="process">
+      <li><div><h3>Você agenda</h3><p>Escolha o dia e o período. Confirmamos por mensagem e lembramos um dia antes.</p></div></li>
+      <li><div><h3>Avaliamos juntos</h3><p>Conversa, exame e simulação. Você sai com o plano e os valores por escrito.</p></div></li>
+      <li><div><h3>Cuidamos de você</h3><p>Sessões com horário respeitado, acompanhamento e retorno para conferir o resultado.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="book" id="agendar" aria-labelledby="t-book" style="padding-bottom:5rem">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Agendamento</span>
+      <h2 id="t-book">Reserve sua avaliação inicial</h2>
+      <p>Preencha ao lado e retornamos no mesmo dia útil para confirmar o horário. Se preferir, chame no WhatsApp.</p>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Avaliação sem compromisso</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Atendimento de segunda a sábado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Remarque sem custo com 24h de antecedência</li>
+      </ul>
+      <p style="margin-top:2rem"><a class="btn btn-cta" href="#agendar">Chamar no WhatsApp</a></p>
+    </div>
+    <form id="f" novalidate aria-label="Formulário de agendamento">
+      <label>Seu nome<input name="nome" autocomplete="name" required></label>
+      <label>WhatsApp ou e-mail<input name="contato" autocomplete="email" required></label>
+      <div class="two">
+        <label>Interesse<select name="servico"><option>Clareamento dental</option><option>Limpeza de pele</option><option>Lentes e facetas</option><option>Harmonização facial</option><option>Alinhadores invisíveis</option><option>Ainda não sei</option></select></label>
+        <label>Melhor período<select name="periodo"><option>Manhã</option><option>Tarde</option><option>Sábado</option></select></label>
+      </div>
+      <label>Algo que devamos saber? (opcional)<textarea name="obs" rows="3"></textarea></label>
+      <button class="btn btn-cta" type="submit">Pedir meu horário</button>
+      <p class="small">Usamos seus dados apenas para confirmar o agendamento.</p>
+      <p id="ok" role="status">Tudo certo! Esta é uma página de demonstração, então nada foi enviado. No site final, o pedido chegaria direto ao seu WhatsApp ou e-mail.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><b>Casa Alva Estética e Odontologia</b> · Responsável técnico e registro: dados de exemplo</p>
+    <p>Projeto de demonstração com empresa fictícia. Nomes, notas e informações são inventados. Resultados dependem de avaliação individual.</p>
+    <p><a href="../">Voltar ao portfólio</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  var r=document.getElementById('rng'),a=document.getElementById('after'),h=document.getElementById('handle');
+  function u(){var v=r.value;a.style.clipPath='inset(0 0 0 '+v+'%)';h.style.left=v+'%';}
+  r.addEventListener('input',u);
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').classList.add('show');this.reset();});
+})();
+</script>
+</body>
+</html>
