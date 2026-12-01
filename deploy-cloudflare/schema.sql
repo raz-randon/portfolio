@@ -15,3 +15,9 @@ CREATE TABLE IF NOT EXISTS orcamento_emails (
   owner_status TEXT NOT NULL,
   customer_status TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS orcamento_chaves (
+  chave TEXT PRIMARY KEY NOT NULL,
+  id TEXT NOT NULL UNIQUE REFERENCES orcamentos(id),
+  digest TEXT NOT NULL
+);
