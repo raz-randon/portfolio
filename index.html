@@ -45,6 +45,7 @@ header a.l{font-size:.95rem;font-weight:600;text-decoration:none;border-bottom:2
 .grid{display:grid;gap:1.5rem;padding-bottom:4.5rem}
 .card{background:var(--card);border:1.5px solid var(--ink);border-radius:1.2rem;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .thumb{aspect-ratio:16/10;position:relative;overflow:hidden;border-bottom:1.5px solid var(--ink)}
 .mock{position:absolute;inset:9% 8% -12%;border-radius:.6rem .6rem 0 0;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);padding:.7rem;display:grid;gap:.4rem;align-content:start}
 .mock b{display:block;height:.35rem;width:30%;border-radius:9px;opacity:.9}
@@ -104,17 +105,17 @@ footer .wrap{display:grid;gap:.4rem}
 
 <div class="wrap grid" aria-label="Demonstrações">
   <a class="card" href="advocacia/">
-    <div class="thumb t1" aria-hidden="true"><div class="mock"><b></b><em></em><em></em><u></u><div class="row"><s></s><s></s><s></s></div></div></div>
+    <div class="thumb"><img src="img/advocacia.webp" width="960" height="600" alt="Prévia da landing page de um escritório de advocacia" loading="lazy"></div>
     <div class="body"><p class="mono">Advocacia</p><h3>Confiança desde a primeira tela</h3><p>Escritório com áreas de atuação, apresentação da equipe, depoimentos e formulário de análise inicial. Visual sóbrio, em azul e dourado.</p>
     <ul><li>Tipografia com serifa</li><li>Formulário</li><li>WhatsApp</li></ul><span class="go">Ver demonstração <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
   </a>
   <a class="card" href="estetica/">
-    <div class="thumb t2" aria-hidden="true"><div class="mock"><b></b><em></em><em></em><u></u><div class="row"><s></s><s></s><s></s></div></div></div>
+    <div class="thumb"><img src="img/estetica.webp" width="960" height="600" alt="Prévia da landing page de uma clínica de estética e odontologia" loading="lazy"></div>
     <div class="body"><p class="mono">Estética e odontologia</p><h3>Acolhimento que leva ao agendamento</h3><p>Clínica com serviços, comparador de antes e depois sem fotos reais e agendamento simples. Visual leve e suave, em verde e rosado.</p>
     <ul><li>Antes e depois</li><li>Agendamento</li><li>Cores suaves</li></ul><span class="go">Ver demonstração <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
   </a>
   <a class="card" href="infoproduto/">
-    <div class="thumb t3" aria-hidden="true"><div class="mock"><b></b><em></em><em></em><u></u><div class="row"><s></s><s></s><s></s></div></div></div>
+    <div class="thumb"><img src="img/infoproduto.webp" width="960" height="600" alt="Prévia da página de vendas de um curso online" loading="lazy"></div>
     <div class="body"><p class="mono">Infoproduto</p><h3>Página de vendas direta e clara</h3><p>Promessa, para quem é, módulos, garantia, perguntas frequentes e chamada final. Visual escuro com destaque em lima, pensado para conversão.</p>
     <ul><li>Módulos</li><li>FAQ</li><li>Botão fixo no celular</li></ul><span class="go">Ver demonstração <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
   </a>
