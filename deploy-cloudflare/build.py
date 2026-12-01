@@ -17,11 +17,11 @@ def once(s,old,new):
 def home(s):
     s=once(s,'content="noindex,nofollow"','content="index,follow"')
     s=once(s,'content="img/og.jpg"','content="https://'+settings['hostname']+'/img/og.jpg"')
-    s=once(s,'<script src="quote.js?v=2" defer></script>','<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>\n<script src="quote.js?v=cloudflare-1" defer></script>')
-    s=once(s,'Ambiente local: as solicitações são registradas neste computador. O canal de contato público será configurado antes da publicação.','As solicitações são registradas de forma privada. O retorno será feito pelo e-mail informado, após avaliação do projeto.')
+    s=once(s,'<script src="quote.js?v=2" defer></script>','<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>\n<script src="quote.js?v=cloudflare-2" defer></script>')
+    s=once(s,'Ambiente local: as solicitações são registradas neste computador. O canal de contato público será configurado antes da publicação.','As solicitações são registradas de forma privada. Uma confirmação é encaminhada por e-mail; o retorno sobre o projeto será feito após avaliação.')
     s=once(s,'<div class="form-actions">', '<div class="cf-turnstile" data-sitekey="'+settings['turnstile_sitekey']+'" data-action="orcamento" data-theme="auto" data-size="flexible"></div>\n<noscript><p class="form-hint">Para enviar o formulário, habilite JavaScript e conclua a verificação de segurança.</p></noscript>\n<div class="form-actions">')
     s=once(s,'Registrar solicitação','Enviar solicitação')
-    s=once(s,'Nesta versão local, ficam armazenados neste computador, fora dos arquivos públicos do site, sem envio a serviços de terceiros. A versão publicada terá seus canais de contato e política de privacidade definidos antes de receber solicitações reais. A preferência de aparência permanece apenas no navegador.','Nome, e-mail e informações do briefing são usados exclusivamente para avaliar o pedido, elaborar uma proposta e responder ao contato. A Cloudflare processa o formulário, a verificação de segurança e a hospedagem. As solicitações ficam em banco privado e são mantidas pelo tempo necessário ao atendimento. Para solicitar acesso, correção ou exclusão, utilize o formulário indicando o pedido de privacidade. Consulte também o <a href="https://www.cloudflare.com/privacypolicy/">aviso de privacidade da Cloudflare</a>. A preferência de aparência permanece apenas no navegador.')
+    s=once(s,'Nesta versão local, ficam armazenados neste computador, fora dos arquivos públicos do site, sem envio a serviços de terceiros. A versão publicada terá seus canais de contato e política de privacidade definidos antes de receber solicitações reais. A preferência de aparência permanece apenas no navegador.','Nome, e-mail e informações do briefing são usados exclusivamente para avaliar o pedido, elaborar uma proposta e responder ao contato. A Cloudflare processa o formulário, a verificação de segurança e a hospedagem; o Google auxilia no envio de notificações e confirmações por e-mail. As solicitações ficam em banco privado e são mantidas pelo tempo necessário ao atendimento. Para solicitar acesso, correção ou exclusão, utilize o formulário indicando o pedido de privacidade. Consulte também o <a href="https://www.cloudflare.com/privacypolicy/">aviso de privacidade da Cloudflare</a>. A preferência de aparência permanece apenas no navegador.')
     return s
 def public_js(s):
     s=once(s,'/* Real local quote capture. The form remains a native POST without JS. */','/* Cloudflare quote capture, verified by Turnstile. */')
@@ -40,7 +40,8 @@ def public_js(s):
       return;
     }
     sending = true;''')
-    s=once(s,"show('Solicitação registrada neste computador. Protocolo: ' + result.id + '. Nenhum e-mail foi enviado.', 'success');","show('Solicitação registrada. Protocolo: ' + result.id + '. Obrigado! O retorno será feito pelo e-mail informado.', 'success');")
+    s=once(s,"show('Solicitação registrada neste computador. Protocolo: ' + result.id + '. Nenhum e-mail foi enviado.', 'success');","show('Solicitação registrada. Protocolo: ' + result.id + (result.emailStatus?.customer === 'sent' ? '. Confirmação encaminhada ao e-mail informado.' : '. Guarde o protocolo; a confirmação por e-mail pode estar pendente.'), 'success');")
+    s=once(s,'AbortSignal.timeout(12000)','AbortSignal.timeout(26000)')
     s=once(s,'      sending = false;','      try { window.turnstile?.reset(); } catch {}\n      sending = false;')
     return s
 allowed={'.html','.css','.js','.svg','.webp','.jpg','.jpeg','.png','.ico','.woff2','.woff','.txt'}
