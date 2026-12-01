@@ -2,291 +2,600 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caixa Redondo | Curso de finanças para quem trabalha por conta própria</title>
-<meta name="description" content="Curso online em 6 módulos para autônomos e freelancers organizarem entradas irregulares, separarem o pessoal do profissional e montarem uma reserva. 7 dias de garantia. (Página de demonstração, produto fictício.)">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0e1013">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caixa Redondo: curso de finanças para autônomos de renda irregular</title>
+<meta name="description" content="Curso online em 6 módulos para autônomos e MEIs de renda irregular: salário fixo pago por você, reserva para meses fracos e calendário de impostos. Projeto de demonstração.">
+<meta name="theme-color" content="#0a0c0b">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Caixa Redondo | Finanças para quem não tem salário fixo">
-<meta property="og:description" content="6 módulos práticos para organizar a renda irregular e parar de depender da sorte do mês.">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e1013'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23c6f432' stroke-width='7'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0e1013; --bg-2:#161a1f; --bg-3:#1d2229; --line:#2a313a; --text:#e8ebef; --muted:#a3acb8;
-  --lime:#c6f432; --lime-d:#a9d61a; --violet:#8b7bff;
-  --display:'Bricolage Grotesque','Arial Black',system-ui,sans-serif; --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --max:1080px;
+<meta property="og:site_name" content="Caixa Redondo">
+<meta property="og:title" content="Todo mês cai um valor diferente. Seu salário não precisa ser.">
+<meta property="og:description" content="Curso em 6 módulos e 31 aulas curtas, com 5 planilhas, para autônomos de renda irregular. Garantia de 7 dias. Projeto de demonstração, produto fictício.">
+<meta property="og:image" content="https://raz-randon.github.io/portfolio/infoproduto/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gráfico de barras de renda irregular com uma linha de salário fixo e o nome Caixa Redondo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Caixa Redondo",
+  "description": "Curso online de finanças para autônomos e MEIs de renda irregular: salário fixo, reserva para meses fracos, calendário de impostos e precificação. Produto fictício de demonstração.",
+  "inLanguage": "pt-BR",
+  "educationalLevel": "Iniciante",
+  "teaches": ["Salário fixo para autônomo (pró-labore)", "Reserva financeira", "Organização de impostos", "Precificação de serviços"],
+  "timeRequired": "PT7H20M",
+  "provider": { "@type": "Organization", "name": "Oficina Caixa Redondo Educação (empresa fictícia)" },
+  "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT7H20M" },
+  "offers": {
+    "@type": "Offer",
+    "price": "297.00",
+    "priceCurrency": "BRL",
+    "category": "Paid",
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": "2027-01-18",
+    "url": "#oferta"
+  }
 }
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;overflow-x:hidden;padding-bottom:4.5rem}
-img,svg{max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.025em}
-p{margin:0}
-.wrap{width:min(var(--max),100% - 2.5rem);margin-inline:auto}
-:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:0;background:var(--lime);color:#0e1013;padding:.75rem 1rem;z-index:100;font-weight:600}
-.skip:focus{left:0}
-.pill{display:inline-flex;gap:.5rem;align-items:center;font-size:.85rem;font-weight:500;color:var(--lime);border:1px solid rgba(198,244,50,.4);padding:.3rem .85rem;border-radius:99px}
-.pill i{width:.5rem;height:.5rem;border-radius:50%;background:var(--lime)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.4rem;padding:.9rem 1.9rem;border-radius:.9rem;font-family:var(--display);font-weight:700;font-size:1.1rem;text-decoration:none;border:2px solid transparent;transition:transform .18s,box-shadow .2s,background .2s}
-.btn-lime{background:var(--lime);color:#0e1013;box-shadow:0 0 0 0 rgba(198,244,50,.5)}
-.btn-lime:hover{background:#d6ff4f;transform:translateY(-3px);box-shadow:0 14px 34px -10px rgba(198,244,50,.5)}
-.btn-lime:active{transform:translateY(0)}
-.btn svg{width:1.2rem;height:1.2rem;transition:transform .2s}
-.btn:hover svg{transform:translateX(4px)}
-.btn-out{border-color:var(--line);color:var(--text);background:transparent;cursor:pointer}
-.btn-out:hover{border-color:var(--lime);color:var(--lime)}
-header.top{padding:1.2rem 0}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center}
-.logo{font-family:var(--display);font-weight:800;font-size:1.3rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
-.logo svg{width:1.7rem;height:1.7rem}
-header.top a.l2{font-size:.92rem;color:var(--muted);text-decoration:none}
-header.top a.l2:hover{color:var(--lime)}
-.hero{padding:2.5rem 0 4.5rem;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;width:42rem;height:42rem;right:-16rem;top:-14rem;background:radial-gradient(circle,rgba(139,123,255,.28),transparent 65%);pointer-events:none}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(#000,transparent 85%);-webkit-mask-image:linear-gradient(#000,transparent 85%);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;display:grid;gap:2.5rem}
-.hero h1{font-size:clamp(2.6rem,10vw,5.2rem);margin:1.4rem 0 1.3rem}
-.hero h1 mark{background:none;color:var(--lime);position:relative;white-space:nowrap}
-.hero h1 mark::after{content:"";position:absolute;left:0;right:0;bottom:-.08em;height:.14em;background:var(--lime);border-radius:4px;transform-origin:left;transform:scaleX(1)}
-.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:36rem}
-.cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin:2rem 0 1.2rem}
-.micro{font-size:.9rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
-.micro span{display:inline-flex;gap:.4rem;align-items:center}
-.micro svg{width:1rem;height:1rem;color:var(--lime)}
-.panel{background:var(--bg-2);border:1px solid var(--line);border-radius:1.4rem;padding:1.4rem;box-shadow:0 40px 60px -40px #000}
-.panel h2{font-size:1rem;font-family:var(--sans);font-weight:600;color:var(--muted);letter-spacing:0;margin-bottom:1rem;display:flex;justify-content:space-between}
-.panel .bars{display:flex;align-items:flex-end;gap:.55rem;height:8rem;padding:0 .2rem}
-.bars i{flex:1;border-radius:.4rem .4rem 0 0;background:var(--bg-3);transition:background .3s}
-.bars i:nth-child(1){height:30%}.bars i:nth-child(2){height:75%}.bars i:nth-child(3){height:15%}.bars i:nth-child(4){height:90%}.bars i:nth-child(5){height:45%}.bars i:nth-child(6){height:60%}
-.panel:hover .bars i{background:#2c3440}
-.panel:hover .bars i:nth-child(n+4){background:var(--lime)}
-.panel .line{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line)}
-.panel .line b{color:var(--lime);font-weight:600}
-.panel small{display:block;margin-top:.8rem;font-size:.78rem;color:var(--muted)}
-section{padding:4.2rem 0}
-.sec-head{max-width:40rem;margin-bottom:2.4rem}
-.sec-head h2{font-size:clamp(2rem,7vw,3.4rem);margin:1rem 0 .9rem}
-.sec-head p{color:var(--muted)}
-.alt{background:var(--bg-2);border-block:1px solid var(--line)}
-.two{display:grid;gap:1.2rem}
-.col{border-radius:1.2rem;padding:1.8rem;border:1px solid var(--line);background:var(--bg-2)}
-.alt .col{background:var(--bg)}
-.col.yes{border-color:rgba(198,244,50,.45)}
-.col h3{font-size:1.5rem;margin-bottom:1.1rem}
-.col ul{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
-.col li{display:flex;gap:.7rem;color:#cfd5dd}
-.col li svg{flex:none;width:1.25rem;height:1.25rem;margin-top:.25rem}
-.yes li svg{color:var(--lime)}
-.no li svg{color:#ff8a7a}
-.mods{display:grid;gap:.8rem}
-details{background:var(--bg-2);border:1px solid var(--line);border-radius:1rem;transition:border-color .2s,background .2s}
-details[open]{border-color:rgba(198,244,50,.5);background:var(--bg-3)}
-summary{list-style:none;cursor:pointer;padding:1.1rem 1.3rem;display:flex;gap:1rem;align-items:center;font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.25}
-summary::-webkit-details-marker{display:none}
-summary .n{flex:none;font-family:var(--display);color:var(--lime);font-size:.95rem;border:1px solid rgba(198,244,50,.4);border-radius:.5rem;padding:.15rem .5rem}
-summary .pl{margin-left:auto;flex:none;width:1.4rem;height:1.4rem;position:relative}
-summary .pl::before,summary .pl::after{content:"";position:absolute;left:50%;top:50%;width:.9rem;height:2px;background:var(--muted);transform:translate(-50%,-50%);transition:transform .25s}
-summary .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
-details[open] .pl::after{transform:translate(-50%,-50%) rotate(0)}
-details:hover{border-color:#47515f}
-details .b{padding:0 1.3rem 1.3rem;color:var(--muted);font-size:1rem}
-details .b ul{margin:.6rem 0 0;padding-left:1.2rem}
-details .b li{margin:.3rem 0}
-.offer{display:grid;gap:1.6rem}
-.price-card{background:linear-gradient(160deg,#1d2229,#12161b);border:1.5px solid var(--lime);border-radius:1.6rem;padding:2rem;position:relative;box-shadow:0 0 60px -20px rgba(198,244,50,.35)}
-.price-card .tag{position:absolute;top:-.9rem;left:1.6rem;background:var(--lime);color:#0e1013;font-weight:700;font-size:.8rem;padding:.25rem .8rem;border-radius:99px}
-.price-card h3{font-size:1.6rem;margin-bottom:.3rem}
-.old{color:var(--muted);text-decoration:line-through;font-size:1rem;margin-top:1rem}
-.price{font-family:var(--display);font-weight:800;font-size:clamp(3rem,12vw,4.4rem);line-height:1;color:#fff}
-.price small{font-size:1.1rem;font-weight:500;color:var(--muted)}
-.price-card ul{list-style:none;padding:0;margin:1.4rem 0;display:grid;gap:.6rem;font-size:.98rem}
-.price-card li{display:flex;gap:.6rem}
-.price-card li svg{flex:none;width:1.15rem;height:1.15rem;color:var(--lime);margin-top:.3rem}
-.price-card .btn{width:100%}
-.guar{display:grid;gap:1rem;align-content:start}
-.guar .seal{width:5.5rem;height:5.5rem;border-radius:50%;border:2px dashed var(--lime);display:grid;place-items:center;font-family:var(--display);font-weight:800;color:var(--lime);font-size:1.7rem;line-height:1;text-align:center}
-.guar .seal small{display:block;font-size:.7rem;font-weight:500;letter-spacing:.05em}
-.guar h3{font-size:1.8rem}
-.guar p{color:var(--muted)}
-.faq{display:grid;gap:.7rem;max-width:46rem}
-.final{text-align:center}
-.final h2{font-size:clamp(2.2rem,8vw,4rem);margin-bottom:1rem}
-.final p{color:var(--muted);max-width:32rem;margin:0 auto 2rem}
-#contato{scroll-margin-top:1rem}
-.mail{max-width:30rem;margin:2rem auto 0;display:grid;gap:.8rem;text-align:left}
-.mail label{display:grid;gap:.35rem;font-size:.9rem;font-weight:500;color:var(--muted)}
-.mail input{font:inherit;color:var(--text);background:var(--bg-2);border:1.5px solid #5b6672;border-radius:.8rem;padding:.8rem 1rem;min-height:3rem;width:100%}
-.mail input:focus{outline:none;border-color:var(--lime);box-shadow:0 0 0 3px rgba(198,244,50,.3)}
-#ok{display:none;color:var(--lime);font-size:.95rem}
-#ok.show{display:block}
-footer.site{border-top:1px solid var(--line);padding:2rem 0 2.4rem;font-size:.85rem;color:var(--muted)}
-footer.site .wrap{display:grid;gap:.5rem}
-footer.site a{color:var(--lime)}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px));background:rgba(14,16,19,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.sticky span{font-size:.9rem;color:var(--muted);line-height:1.2}
-.sticky b{display:block;color:#fff;font-size:1rem}
-.sticky .btn{min-height:2.8rem;padding:.55rem 1.2rem;font-size:1rem}
-@media (min-width:760px){
-  .two{grid-template-columns:1fr 1fr}
-  .offer{grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
-}
-@media (min-width:960px){
-  .hero{padding:4rem 0 6.5rem}
-  .hero .wrap{grid-template-columns:1.3fr .7fr;align-items:center;gap:3rem}
-  section{padding:6rem 0}
-  body{padding-bottom:0}
-  .sticky{display:none}
-}
-@media (prefers-reduced-motion:no-preference){
-  .hero .wrap>*{animation:up .7s both}
-  .hero .wrap>*:nth-child(2){animation-delay:.15s}
-  .hero h1 mark::after{animation:draw .9s .5s both}
-  @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-  @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#inicio" aria-label="Caixa Redondo, início"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#c6f432" stroke-width="5"/></svg>Caixa Redondo</a>
-    <a class="l2" href="#modulos">Ver módulos</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="hdr" id="topo">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#topo" aria-label="Caixa Redondo, início">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="var(--lime)"/></svg>
+      <span>Caixa Redondo</span>
+    </a>
+    <nav class="nav" aria-label="Seções da página">
+      <a href="#metodo">Método</a>
+      <a href="#dentro">Dentro do curso</a>
+      <a href="#oferta">Preço</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn-sm" href="#oferta">Quero entrar</a>
   </div>
 </header>
 
 <main id="conteudo">
-<section class="hero" id="inicio" style="padding-top:2.5rem">
-  <div class="wrap">
-    <div>
-      <p class="pill"><i></i>Curso online com acesso imediato</p>
-      <h1>Pare de depender da sorte do <mark>mês</mark>.</h1>
-      <p class="lead">Um método de 6 módulos para quem tem renda que oscila: separar o pessoal do profissional, saber quanto pode gastar e formar uma reserva, mesmo quando o mês fecha apertado.</p>
-      <div class="cta-row">
-        <a class="btn btn-lime" href="#contato">Quero entrar no curso
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-out" href="#modulos">Ver o que vem dentro</a>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">Finanças para autônomos de renda irregular</p>
+      <h1 id="h-hero" class="reveal" style="--d:.08s">Todo mês cai um valor diferente. <em>Seu salário não precisa ser.</em></h1>
+      <p class="lead reveal" style="--d:.16s">O Caixa Redondo ensina, em 31 aulas curtas e 5 planilhas prontas, a pagar a si mesmo um valor fixo, guardar nos meses bons para cobrir os fracos e separar o imposto antes de gastar.</p>
+      <div class="cta-row reveal" style="--d:.24s">
+        <a class="btn btn-lg" href="#oferta">Quero entrar no Caixa Redondo <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn-link" href="#dentro">Ver o que vem dentro</a>
       </div>
-      <p class="micro">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>7 dias de garantia</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aulas curtas, de 8 a 15 min</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Planilhas prontas</span>
-      </p>
-    </div>
-    <aside class="panel" aria-label="Exemplo ilustrativo de entradas irregulares">
-      <h2><span>Entradas dos últimos 6 meses</span><span>exemplo</span></h2>
-      <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="line"><span>Média mensal organizada</span><b>valor fixo para você</b></p>
-      <small>Ilustração: a ideia do curso é transformar renda irregular em um "salário" previsível.</small>
-    </aside>
-  </div>
-</section>
-
-<section class="alt" aria-labelledby="t-quem">
-  <div class="wrap">
-    <div class="sec-head"><p class="pill">Para quem é</p><h2 id="t-quem">Feito para quem fatura por conta própria</h2><p>Freelancers, autônomos, microempreendedores e prestadores de serviço. Se o dinheiro entra de um jeito e sai de outro, é aqui.</p></div>
-    <div class="two">
-      <div class="col yes"><h3>É para você se</h3><ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Seu faturamento muda muito de um mês para outro</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mistura conta pessoal e do negócio e não sabe quanto sobra</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Quer reserva de emergência, mas "nunca sobra"</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tem 30 minutos por semana para aplicar o método</li></ul></div>
-      <div class="col no"><h3>Não é para você se</h3><ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Procura fórmula de enriquecimento rápido</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Quer dicas de investimento de alto risco</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Não pretende anotar os próprios gastos nem por um mês</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="modulos" aria-labelledby="t-mod">
-  <div class="wrap">
-    <div class="sec-head"><p class="pill">Conteúdo</p><h2 id="t-mod">6 módulos, do caos ao caixa em dia</h2><p>Cada módulo termina com uma tarefa prática de 30 minutos. Você aprende fazendo, com os seus números.</p></div>
-    <div class="mods">
-      <details open><summary><span class="n">01</span>Diagnóstico: para onde vai o seu dinheiro<span class="pl" aria-hidden="true"></span></summary><div class="b">Mapa dos últimos 90 dias em uma planilha pronta. Você descobre custos fixos, variáveis e os vazamentos que ninguém percebe.<ul><li>Planilha de diagnóstico preenchida em 30 min</li><li>Como ler o extrato sem se assustar</li></ul></div></details>
-      <details><summary><span class="n">02</span>Duas contas, dois bolsos<span class="pl" aria-hidden="true"></span></summary><div class="b">Como separar o dinheiro do negócio do pessoal e definir um pró-labore, mesmo sendo MEI ou sem CNPJ.</div></details>
-      <details><summary><span class="n">03</span>O salário que você cria<span class="pl" aria-hidden="true"></span></summary><div class="b">Calcule a sua média, defina um valor fixo mensal e use o "mês bom" para pagar o "mês ruim".</div></details>
-      <details><summary><span class="n">04</span>Reserva de emergência possível<span class="pl" aria-hidden="true"></span></summary><div class="b">Quanto guardar, onde deixar e como construir mesmo com pouca sobra, em passos pequenos e automáticos.</div></details>
-      <details><summary><span class="n">05</span>Impostos e preço sem dor de cabeça<span class="pl" aria-hidden="true"></span></summary><div class="b">Noções de MEI e Simples, como incluir imposto e folga no preço e o que reservar para a guia do mês.</div></details>
-      <details><summary><span class="n">06</span>Rotina de 30 minutos por semana<span class="pl" aria-hidden="true"></span></summary><div class="b">Um ritual curto para manter tudo em dia, com checklist semanal e revisão mensal para ajustar o plano.</div></details>
-    </div>
-  </div>
-</section>
-
-<section class="alt" aria-labelledby="t-oferta">
-  <div class="wrap offer">
-    <div class="guar">
-      <div class="seal" aria-hidden="true"><span>7<small>DIAS</small></span></div>
-      <h3 id="t-oferta">Garantia incondicional de 7 dias</h3>
-      <p>Assista, aplique o primeiro módulo e, se achar que não é para você, peça o reembolso em até 7 dias após a compra. Sem perguntas e sem letras miúdas.</p>
-      <p>É o nosso jeito de dizer que o risco é todo nosso.</p>
-    </div>
-    <div class="price-card">
-      <span class="tag">Oferta de lançamento</span>
-      <h3>Curso Caixa Redondo</h3>
-      <p class="old">De R$ 297</p>
-      <p class="price"><small>12x de </small>R$ 19<small>,70</small></p>
-      <p style="color:var(--muted);font-size:.9rem">ou R$ 197 à vista. Valores de exemplo.</p>
-      <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>6 módulos em vídeo (cerca de 2h30 no total)</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kit de planilhas editáveis</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bônus: guia de preço para freelancers</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acesso por 12 meses e atualizações</li>
+      <ul class="assure reveal" style="--d:.32s">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>7 dias de garantia</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>12 meses de acesso</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>3x de R$ 99 sem juros</li>
       </ul>
-      <a class="btn btn-lime" href="#contato">Garantir minha vaga</a>
+    </div>
+
+    <figure class="dash reveal" style="--d:.2s" data-anim>
+      <figcaption class="dash-top">
+        <span class="dash-title">Quanto entrou em cada mês</span>
+        <span class="chip">Exemplo ilustrativo</span>
+      </figcaption>
+      <div class="chart" role="img" aria-label="Gráfico de barras com a renda mensal de um autônomo de exemplo, de março a outubro: R$ 2.900, 5.600, 3.100, 6.800, 2.400, 4.900, 5.200 e 3.300. A média é R$ 4.275. Uma linha marca o salário fixo de R$ 3.600: quatro meses ficaram acima e quatro abaixo.">
+        <div class="plot" aria-hidden="true">
+          <div class="area">
+            <i class="gl" style="--y:0%"><s>0</s></i>
+            <i class="gl" style="--y:25%"><s>2 mil</s></i>
+            <i class="gl" style="--y:50%"><s>4 mil</s></i>
+            <i class="gl" style="--y:75%"><s>6 mil</s></i>
+            <i class="gl" style="--y:100%"><s>8 mil</s></i>
+            <i class="ref ref-avg" style="--y:53.4%"></i>
+            <i class="ref ref-fix" style="--y:45%"></i>
+            <div class="cols">
+              <div class="bar lo" style="--h:36.25%;--i:0"><b>2.900</b></div>
+              <div class="bar hi" style="--h:70%;--i:1"><b>5.600</b></div>
+              <div class="bar lo" style="--h:38.75%;--i:2"><b>3.100</b></div>
+              <div class="bar hi" style="--h:85%;--i:3"><b>6.800</b></div>
+              <div class="bar lo" style="--h:30%;--i:4"><b>2.400</b></div>
+              <div class="bar hi" style="--h:61.25%;--i:5"><b>4.900</b></div>
+              <div class="bar hi" style="--h:65%;--i:6"><b>5.200</b></div>
+              <div class="bar lo" style="--h:41.25%;--i:7"><b>3.300</b></div>
+            </div>
+          </div>
+          <div class="months"><span>mar</span><span>abr</span><span>mai</span><span>jun</span><span>jul</span><span>ago</span><span>set</span><span>out</span></div>
+        </div>
+      </div>
+      <ul class="legend" aria-hidden="true">
+        <li><i class="sw sw-fix"></i>Seu salário fixo: R$ 3.600</li>
+        <li><i class="sw sw-avg"></i>Média: R$ 4.275</li>
+        <li><i class="sw sw-hi"></i>Mês acima</li>
+        <li><i class="sw sw-lo"></i>Mês abaixo: o colchão cobre</li>
+      </ul>
+      <div class="ring-card" role="img" aria-label="Colchão de reserva: 1,5 mês de salário, metade da meta de 3 meses">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="7"/><circle class="ring" cx="32" cy="32" r="26" fill="none" stroke="var(--lime)" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="50" transform="rotate(-90 32 32)"/></svg>
+        <p aria-hidden="true"><strong>R$ 5.400 de sobra</strong><span>1,5 mês do salário fixo<br>meta: 3 meses</span></p>
+      </div>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <dl class="facts reveal">
+      <div><dt>aulas curtas</dt><dd>31</dd></div>
+      <div><dt>módulos</dt><dd>6</dd></div>
+      <div><dt>planilhas editáveis</dt><dd>5</dd></div>
+      <div><dt>de conteúdo</dt><dd>7h20</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="paper pain" aria-labelledby="h-dor">
+  <div class="wrap">
+    <div class="pain-head">
+      <p class="eyebrow eyebrow-dark reveal">O problema de verdade</p>
+      <h2 id="h-dor" class="reveal" style="--d:.06s">Não é que você ganhe pouco. É que ninguém ensinou a viver de um dinheiro que chega torto.</h2>
+    </div>
+
+    <div class="pain-grid">
+      <div class="pain-cards">
+        <article class="pcard reveal">
+          <span class="pnum" aria-hidden="true">01</span>
+          <h3>No mês bom, você gasta como se todos fossem assim</h3>
+          <p>O dinheiro entra de uma vez, parece sobrar, e a conta do mês seguinte já nasce sem lastro.</p>
+        </article>
+        <article class="pcard reveal" style="--d:.08s">
+          <span class="pnum" aria-hidden="true">02</span>
+          <h3>No mês fraco, o cartão vira capital de giro</h3>
+          <p>A fatura sobe, os juros somam e o mês seguinte começa pagando o anterior.</p>
+        </article>
+        <article class="pcard reveal" style="--d:.16s">
+          <span class="pnum" aria-hidden="true">03</span>
+          <h3>O imposto chega junto e sempre de surpresa</h3>
+          <p>Ele estava lá o tempo todo. Só não tinha um lugar separado para esperar a data.</p>
+        </article>
+      </div>
+
+      <figure class="cmp reveal" style="--d:.1s" data-anim>
+        <figcaption class="cmp-title">Saldo da conta ao longo de 12 meses (ilustração)</figcaption>
+        <svg class="cmp-svg" viewBox="0 0 560 250" role="img" aria-label="Duas linhas de saldo. Sem método, o saldo oscila e cai abaixo de zero em três momentos. Com salário fixo e colchão, o saldo sobe de forma estável e nunca fica negativo.">
+          <g aria-hidden="true">
+            <line class="cz" x1="0" y1="150" x2="560" y2="150"/>
+            <text class="ct" x="4" y="144">R$ 0</text>
+            <rect x="0" y="150" width="560" height="100" fill="url(#neg)"/>
+            <path class="cl cl-bad" pathLength="1" d="M0 120 L46 66 L92 126 L138 196 L184 108 L230 44 L276 158 L322 214 L368 128 L414 62 L460 172 L506 222 L560 186"/>
+            <path class="cl cl-good" pathLength="1" d="M0 128 C60 120 100 124 150 110 S250 100 300 88 S410 76 460 66 S520 52 560 44"/>
+            <circle class="cdot cdot-bad" cx="560" cy="186" r="5"/>
+            <circle class="cdot cdot-good" cx="560" cy="44" r="5"/>
+          </g>
+          <defs><linearGradient id="neg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb257" stop-opacity=".16"/><stop offset="1" stop-color="#ffb257" stop-opacity="0"/></linearGradient></defs>
+        </svg>
+        <ul class="cmp-leg" aria-hidden="true">
+          <li><i class="sw sw-lo"></i>Sem método: tudo depende do mês</li>
+          <li><i class="sw sw-hi"></i>Com salário fixo e colchão</li>
+        </ul>
+        <dl class="cmp-stats" aria-hidden="true">
+          <div><dd>3</dd><dt>mergulhos abaixo de zero sem método</dt></div>
+          <div><dd class="g">0</dd><dt>com salário fixo e colchão</dt></div>
+        </dl>
+      </figure>
     </div>
   </div>
 </section>
 
-<section aria-labelledby="t-faq">
+<!-- MÉTODO -->
+<section class="method" id="metodo" aria-labelledby="h-metodo">
   <div class="wrap">
-    <div class="sec-head"><p class="pill">Dúvidas</p><h2 id="t-faq">Perguntas frequentes</h2></div>
-    <div class="faq">
-      <details><summary>Preciso entender de finanças?<span class="pl" aria-hidden="true"></span></summary><div class="b">Não. O curso começa do zero e usa exemplos do dia a dia de quem trabalha por conta própria.</div></details>
-      <details><summary>Quanto tempo por semana vou gastar?<span class="pl" aria-hidden="true"></span></summary><div class="b">Cerca de 1 hora na primeira semana e 30 minutos por semana depois disso, entre aula e tarefa.</div></details>
-      <details><summary>Serve se eu for MEI ou não tiver CNPJ?<span class="pl" aria-hidden="true"></span></summary><div class="b">Sim. O método funciona nos dois casos, e o módulo 5 explica o que muda em cada situação.</div></details>
-      <details><summary>O curso promete que vou ganhar mais?<span class="pl" aria-hidden="true"></span></summary><div class="b">Não. O foco é organizar e dar previsibilidade ao dinheiro que você já recebe. Os resultados dependem da aplicação de cada pessoa.</div></details>
-      <details><summary>Como funciona a garantia?<span class="pl" aria-hidden="true"></span></summary><div class="b">Você tem 7 dias corridos, a partir da compra, para pedir o reembolso integral por mensagem. Sem burocracia.</div></details>
-      <details><summary>Por quanto tempo tenho acesso?<span class="pl" aria-hidden="true"></span></summary><div class="b">12 meses, com todas as atualizações do período.</div></details>
+    <div class="sec-head">
+      <p class="eyebrow reveal">O método</p>
+      <h2 id="h-metodo" class="reveal" style="--d:.06s">Quatro movimentos, nesta ordem. Cada um termina numa planilha que você já usa na mesma semana.</h2>
+    </div>
+
+    <ol class="steps">
+      <li class="reveal"><span class="step-n" aria-hidden="true">1</span><h3>Medir</h3><p>Descobrir o que realmente entra e sai, sem achismo.</p></li>
+      <li class="reveal" style="--d:.07s"><span class="step-n" aria-hidden="true">2</span><h3>Nivelar</h3><p>Criar o salário fixo e precificar o trabalho com custo real.</p></li>
+      <li class="reveal" style="--d:.14s"><span class="step-n" aria-hidden="true">3</span><h3>Proteger</h3><p>Montar o colchão e deixar o imposto separado antes de gastar.</p></li>
+      <li class="reveal" style="--d:.21s"><span class="step-n" aria-hidden="true">4</span><h3>Manter</h3><p>Uma revisão de 20 minutos por semana, sem planilha gigante.</p></li>
+    </ol>
+
+    <div class="mods-bar reveal">
+      <h3 class="mods-title">Os 6 módulos <span>31 aulas, 7h20</span></h3>
+      <button type="button" class="btn-ghost" id="toggleAll" aria-pressed="false">Abrir todos</button>
+    </div>
+
+    <div class="mods" id="mods">
+      <details class="mod reveal" open>
+        <summary>
+          <span class="mod-n" aria-hidden="true">01</span>
+          <span class="mod-t"><strong>Mapa do caixa</strong><small>5 aulas, 1h02 &middot; Entrega: planilha de diagnóstico</small></span>
+          <svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        </summary>
+        <div class="mod-body">
+          <p>Antes de qualquer regra, você olha seus últimos 6 meses de frente e descobre o seu mês pior, o médio e o melhor.</p>
+          <ol class="lessons">
+            <li><span>1.1</span>Por que o caixa de autônomo não fecha<em>9 min</em></li>
+            <li><span>1.2</span>Entradas e saídas: o que contar de verdade<em>14 min</em></li>
+            <li><span>1.3</span>Separando a conta pessoal da conta do trabalho<em>11 min</em></li>
+            <li><span>1.4</span>Montando o diagnóstico dos últimos 6 meses<em>19 min</em></li>
+            <li><span>1.5</span>Lendo os números: pior, médio e melhor mês<em>9 min</em></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="mod reveal">
+        <summary>
+          <span class="mod-n" aria-hidden="true">02</span>
+          <span class="mod-t"><strong>Seu salário fixo</strong><small>6 aulas, 1h28 &middot; Entrega: planilha Salário fixo</small></span>
+          <svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        </summary>
+        <div class="mod-body">
+          <p>A regra da média: você calcula um valor que a sua renda sustenta com folga e passa a pagar a si mesmo todo dia 5.</p>
+          <ol class="lessons">
+            <li><span>2.1</span>A ideia do salário fixo<em>10 min</em></li>
+            <li><span>2.2</span>Calculando a média sem se enganar<em>15 min</em></li>
+            <li><span>2.3</span>A regra da média &times; 0,85<em>15 min</em></li>
+            <li><span>2.4</span>Dia do pagamento e transferência automática<em>12 min</em></li>
+            <li><span>2.5</span>O que fazer no mês que sobra e no que falta<em>17 min</em></li>
+            <li><span>2.6</span>Planilha Salário fixo, passo a passo<em>19 min</em></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="mod reveal">
+        <summary>
+          <span class="mod-n" aria-hidden="true">03</span>
+          <span class="mod-t"><strong>O colchão</strong><small>5 aulas, 1h06 &middot; Entrega: planilha Colchão</small></span>
+          <svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        </summary>
+        <div class="mod-body">
+          <p>Quanto guardar, em quantas etapas e quando usar. Você aprende os tipos de lugar para guardar, sem indicar produto nem prometer rendimento.</p>
+          <ol class="lessons">
+            <li><span>3.1</span>Quanto de colchão: 1, 3 ou 6 meses<em>11 min</em></li>
+            <li><span>3.2</span>Onde guardar: liquidez e risco, sem jargão<em>16 min</em></li>
+            <li><span>3.3</span>Montando o colchão por etapas<em>13 min</em></li>
+            <li><span>3.4</span>Quando usar e como repor<em>12 min</em></li>
+            <li><span>3.5</span>Planilha Colchão<em>14 min</em></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="mod reveal">
+        <summary>
+          <span class="mod-n" aria-hidden="true">04</span>
+          <span class="mod-t"><strong>Imposto sem susto</strong><small>5 aulas, 1h12 &middot; Entrega: calendário de vencimentos</small></span>
+          <svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        </summary>
+        <div class="mod-body">
+          <p>Conteúdo educativo para organizar o que você deve separar e quando. As regras do seu caso devem ser confirmadas com o seu contador.</p>
+          <ol class="lessons">
+            <li><span>4.1</span>MEI, autônomo e PJ: o que muda no seu caixa<em>15 min</em></li>
+            <li><span>4.2</span>Separar o imposto antes de gastar<em>14 min</em></li>
+            <li><span>4.3</span>Calendário de vencimentos do ano<em>13 min</em></li>
+            <li><span>4.4</span>O que perguntar ao seu contador<em>17 min</em></li>
+            <li><span>4.5</span>Imposto de renda: papéis em ordem o ano todo<em>13 min</em></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="mod reveal">
+        <summary>
+          <span class="mod-n" aria-hidden="true">05</span>
+          <span class="mod-t"><strong>Preço com custo real</strong><small>5 aulas, 1h24 &middot; Entrega: calculadora de preço</small></span>
+          <svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        </summary>
+        <div class="mod-body">
+          <p>Quanto custa, de verdade, uma hora do seu trabalho, e como falar de preço e de prazo de pagamento sem constrangimento.</p>
+          <ol class="lessons">
+            <li><span>5.1</span>Quanto custa uma hora do seu trabalho<em>18 min</em></li>
+            <li><span>5.2</span>Custos escondidos: ferramentas, imposto e tempo parado<em>16 min</em></li>
+            <li><span>5.3</span>Preço por hora ou por projeto<em>17 min</em></li>
+            <li><span>5.4</span>Como falar de preço e de prazo de pagamento<em>18 min</em></li>
+            <li><span>5.5</span>Cliente atrasou: mensagens prontas<em>15 min</em></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="mod reveal">
+        <summary>
+          <span class="mod-n" aria-hidden="true">06</span>
+          <span class="mod-t"><strong>A rotina de 20 minutos</strong><small>5 aulas, 1h08 &middot; Entrega: roteiro de revisão semanal</small></span>
+          <svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        </summary>
+        <div class="mod-body">
+          <p>O que mantém o sistema de pé depois do entusiasmo: uma revisão curta por semana e um fechamento por mês.</p>
+          <ol class="lessons">
+            <li><span>6.1</span>A revisão semanal de 20 minutos<em>12 min</em></li>
+            <li><span>6.2</span>O fechamento do mês<em>15 min</em></li>
+            <li><span>6.3</span>Metas pequenas por trimestre<em>14 min</em></li>
+            <li><span>6.4</span>Quando algo foge do plano: mês zero, gasto grande<em>15 min</em></li>
+            <li><span>6.5</span>Seu plano para os próximos 12 meses<em>12 min</em></li>
+          </ol>
+        </div>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="alt final" id="contato" aria-labelledby="t-final">
+<!-- DENTRO DO CURSO -->
+<section class="inside" id="dentro" aria-labelledby="h-dentro">
   <div class="wrap">
-    <h2 id="t-final">O próximo mês pode fechar diferente.</h2>
-    <p>Deixe seu e-mail e avisamos assim que o acesso for liberado. Sem spam.</p>
-    <a class="btn btn-lime" href="#contato">Quero entrar no curso</a>
-    <form class="mail" id="f" novalidate aria-label="Receber aviso de liberação">
-      <label>Seu melhor e-mail<input type="email" name="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
-      <button class="btn btn-out" type="submit">Avisar quando abrir</button>
-      <p id="ok" role="status">Anotado! É uma página de demonstração, então nada foi enviado. No site final, o e-mail iria para a sua ferramenta de vendas.</p>
-    </form>
+    <div class="sec-head sec-head-c">
+      <p class="eyebrow reveal">O que vem dentro</p>
+      <h2 id="h-dentro" class="reveal" style="--d:.06s">Você vê o produto antes de comprar</h2>
+      <p class="sub reveal" style="--d:.12s">Estas são as telas, planilhas e o certificado do curso. Os números são de um autônomo de exemplo.</p>
+    </div>
+
+    <div class="bento">
+
+      <!-- Tela do aluno -->
+      <article class="cell cell-win reveal">
+        <div class="cell-copy">
+          <h3>Aulas curtas, com o material na mesma tela</h3>
+          <p>De 9 a 19 minutos cada. Ritmo de 1,25&times;, legenda e anotações por aula.</p>
+        </div>
+        <div class="win" role="img" aria-label="Tela do aluno: player de vídeo da aula 2.3, A regra da média vezes 0,85, com a lista de módulos ao lado e 31 por cento de progresso.">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>aluno.caixaredondo.example/modulo-2/aula-3</span></div>
+          <div class="win-body" aria-hidden="true">
+            <div class="win-main">
+              <div class="player">
+                <div class="slide">
+                  <p class="slide-k">Módulo 2 &middot; Aula 3</p>
+                  <p class="slide-t">Salário fixo = média <span>&times; 0,85</span></p>
+                  <div class="slide-bars"><i style="--h:42%"></i><i style="--h:80%"></i><i style="--h:46%"></i><i style="--h:100%"></i><i style="--h:35%"></i><i style="--h:72%"></i><u></u></div>
+                </div>
+                <div class="ctrl"><svg class="ico" viewBox="0 0 24 24"><rect x="6" y="5" width="4.5" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2" fill="currentColor"/></svg><b>06:12 / 14:48</b><div class="prog"><i></i></div><b>1,25&times;</b></div>
+              </div>
+              <div class="lesson-meta">
+                <p class="lm-k">A regra da média &times; 0,85</p>
+                <div class="tabs"><span class="on">Aulas</span><span>Material</span><span>Dúvidas</span><span>Anotações</span></div>
+              </div>
+            </div>
+            <div class="win-side">
+              <p class="ws-k">Seu progresso <b>31%</b></p>
+              <div class="ws-prog"><i></i></div>
+              <ul>
+                <li class="done"><span class="dot"><svg class="ico"><use href="#i-check"/></svg></span>1. Mapa do caixa<em>5/5</em></li>
+                <li class="cur"><span class="dot cur-dot"></span>2. Seu salário fixo<em>3/6</em></li>
+                <li class="sub done"><span class="dot"><svg class="ico"><use href="#i-check"/></svg></span>2.2 Calculando a média</li>
+                <li class="sub now"><span class="dot cur-dot"></span>2.3 Média &times; 0,85</li>
+                <li class="sub"><span class="dot"></span>2.4 Dia do pagamento</li>
+                <li><span class="dot"></span>3. O colchão<em>0/5</em></li>
+                <li><span class="dot"></span>4. Imposto sem susto<em>0/5</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Planilha -->
+      <article class="cell cell-sheet reveal" style="--d:.04s">
+        <div class="cell-copy">
+          <h3>Planilha de diagnóstico</h3>
+          <p>Preencha seis meses e veja a média, o pior mês e quantas vezes você ficou no vermelho.</p>
+        </div>
+        <div class="sheet" role="img" aria-label="Planilha de diagnóstico preenchida com seis meses de exemplo: entrada média de R$ 4.283, saída média de R$ 3.725 e três meses no vermelho.">
+          <div class="sheet-tabs" aria-hidden="true"><span class="on">1. Diagnóstico</span><span>2. Salário fixo</span><span>3. Colchão</span></div>
+          <div class="fbar" aria-hidden="true"><b>B9</b><span class="fx">fx</span><code>=MÉDIA(B2:B7)</code></div>
+          <table class="grid" aria-hidden="true">
+            <thead><tr><th class="rn"></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
+            <tbody>
+              <tr class="hd"><th class="rn">1</th><td>Mês</td><td class="n">Entrou</td><td class="n">Saída</td><td class="n">Resultado</td></tr>
+              <tr><th class="rn">2</th><td>Março</td><td class="n">2.900</td><td class="n">3.640</td><td class="n neg">-740</td></tr>
+              <tr><th class="rn">3</th><td>Abril</td><td class="n">5.600</td><td class="n">3.810</td><td class="n pos">1.790</td></tr>
+              <tr><th class="rn">4</th><td>Maio</td><td class="n">3.100</td><td class="n">3.560</td><td class="n neg">-460</td></tr>
+              <tr><th class="rn">5</th><td>Junho</td><td class="n">6.800</td><td class="n">4.120</td><td class="n pos">2.680</td></tr>
+              <tr><th class="rn">6</th><td>Julho</td><td class="n">2.400</td><td class="n">3.490</td><td class="n neg">-1.090</td></tr>
+              <tr><th class="rn">7</th><td>Agosto</td><td class="n">4.900</td><td class="n">3.730</td><td class="n pos">1.170</td></tr>
+              <tr class="tot"><th class="rn">8</th><td>Total</td><td class="n">25.700</td><td class="n">22.350</td><td class="n pos">3.350</td></tr>
+              <tr class="avg"><th class="rn">9</th><td>Média</td><td class="n sel">4.283</td><td class="n">3.725</td><td class="n">&nbsp;</td></tr>
+              <tr class="red"><th class="rn">10</th><td colspan="4">No vermelho: 3 de 6 meses</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- Celular -->
+      <article class="cell cell-phone reveal" style="--d:.08s">
+        <div class="cell-copy">
+          <h3>Seu caixa no bolso</h3>
+          <p>As planilhas vêm com versão para celular, para registrar um gasto em 10 segundos.</p>
+        </div>
+        <div class="phone" role="img" aria-label="Celular mostrando o painel Meu caixa: colchão de 1,5 mês, entradas e saídas do mês e os próximos vencimentos.">
+          <div class="screen" aria-hidden="true">
+            <div class="pstat"><span>18:20</span><span class="pbat"><i></i></span></div>
+            <p class="ph-k">Este mês</p>
+            <p class="ph-t">Meu caixa</p>
+            <div class="pcard-ring">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="7"/><circle cx="32" cy="32" r="26" fill="none" stroke="var(--lime)" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="50" transform="rotate(-90 32 32)"/><text x="32" y="36" text-anchor="middle">1,5</text></svg>
+              <p><b>Colchão</b>R$ 5.400<span>meta: 3 meses</span></p>
+            </div>
+            <div class="pmini">
+              <p><span>Entrou</span><b class="pos">R$ 4.980</b></p>
+              <p><span>Saiu</span><b>R$ 3.710</b></p>
+            </div>
+            <p class="ph-sec">Próximos 15 dias</p>
+            <ul class="pl">
+              <li><span class="pd">05</span><span>Seu salário fixo</span><b>R$ 3.600</b></li>
+              <li><span class="pd">12</span><span>Cartão</span><b>R$ 1.180</b></li>
+              <li><span class="pd">20</span><span>Imposto do mês</span><b>R$ 412</b></li>
+            </ul>
+            <div class="ptab"><i class="on"></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Certificado -->
+      <article class="cell cell-cert reveal" style="--d:.12s">
+        <div class="cell-copy">
+          <h3>Certificado de conclusão</h3>
+          <p>Emitido ao terminar as 31 aulas, com carga horária e código de verificação.</p>
+        </div>
+        <div class="cert" role="img" aria-label="Certificado de conclusão do curso Caixa Redondo em nome de Marina Albuquerque, exemplo, carga horária de 7 horas e 20 minutos.">
+          <div class="cert-in" aria-hidden="true">
+            <p class="cert-k">Certificado de conclusão</p>
+            <p class="cert-brand">Caixa Redondo</p>
+            <p class="cert-s">Certificamos que</p>
+            <p class="cert-name">Marina Albuquerque</p>
+            <p class="cert-s">concluiu as 31 aulas do curso de finanças para autônomos de renda irregular.</p>
+            <div class="cert-foot">
+              <div class="sig"><svg viewBox="0 0 120 36"><path d="M4 26c10-18 16-22 20-16 4 7-12 18-6 18 9 0 12-14 20-14 6 0 2 12 8 12 7 0 10-12 18-12 4 0 3 6 8 6 5 0 8-3 12-3" fill="none" stroke="#2a2f24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Helena Prado, instrutora</span></div>
+              <svg class="seal" viewBox="0 0 80 80"><defs><radialGradient id="gold" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#f6e7a6"/><stop offset=".55" stop-color="#d2b04c"/><stop offset="1" stop-color="#9c7a22"/></radialGradient></defs><path d="M40 3l6.2 5.2 8-1.2 3.6 7.2 7.6 3-.4 8.1 5.6 5.8-4.2 6.9 1.8 8-7.6 2.9-3.2 7.4-8-.8L40 77l-6-5.4-8 .8-3.2-7.4-7.6-2.9 1.8-8L7 47.2l5.6-5.8-.4-8.1 7.6-3 3.6-7.2 8 1.2z" fill="url(#gold)"/><circle cx="40" cy="40" r="22" fill="none" stroke="#7a5d14" stroke-width="1.2"/><text x="40" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#4a3808">7h20</text><text x="40" y="50" text-anchor="middle" font-size="7" fill="#4a3808">31 AULAS</text></svg>
+              <div class="cert-code"><span>Código</span>CR-0000-EXEMPLO</div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <ul class="incl reveal">
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Calendário de vencimentos para editar</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Modelos de mensagem para cliente atrasado</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Canal de dúvidas, com resposta em até 2 dias úteis</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Atualizações do conteúdo durante os 12 meses</li>
+    </ul>
   </div>
 </section>
+
+<!-- PROVA + INSTRUTORA -->
+<section class="paper proof" id="prova" aria-labelledby="h-prova">
+  <div class="wrap">
+    <div class="proof-head">
+      <h2 id="h-prova" class="reveal">Como costuma ser o primeiro mês</h2>
+      <p class="tagnote reveal" style="--d:.06s"><strong>Depoimentos de exemplo.</strong> Pessoas e histórias fictícias, escritas para esta demonstração.</p>
+    </div>
+    <div class="quotes">
+      <figure class="quote reveal">
+        <blockquote><p>Eu achava que precisava ganhar mais para me organizar. Na terceira aula percebi que precisava saber quanto <em>podia</em> tirar. Hoje pago meu salário no dia 5, mesmo em mês fraco.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">RC</span><span><strong>Renata Cavalcante</strong><small>Designer freelancer (exemplo)</small></span></figcaption>
+      </figure>
+      <figure class="quote reveal" style="--d:.08s">
+        <blockquote><p>O módulo do imposto me fez separar uma parte de cada recebimento no mesmo dia. Parece pouco, mas acabou o susto de março.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">DM</span><span><strong>Diego Moura</strong><small>Eletricista, MEI (exemplo)</small></span></figcaption>
+      </figure>
+      <figure class="quote reveal" style="--d:.16s">
+        <blockquote><p>Gostei de não ser aula de guru. É direto, tem planilha e termina em 20 minutos por semana. Consegui manter, que era meu problema de sempre.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">LB</span><span><strong>Letícia Barros</strong><small>Fotógrafa de eventos (exemplo)</small></span></figcaption>
+      </figure>
+    </div>
+
+    <div class="teacher reveal">
+      <div class="t-av" aria-hidden="true">HP</div>
+      <div>
+        <h3>Quem ensina: Helena Prado <span>(personagem fictícia)</span></h3>
+        <p>Educadora financeira que passou a primeira década da carreira em contas a pagar de uma agência de publicidade e viu, de dentro, como freelancers recebem tarde, torto e sem previsão. Ensina com planilha aberta e sem termo difícil.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer" id="oferta" aria-labelledby="h-oferta">
+  <div class="wrap offer-grid">
+    <div class="offer-copy">
+      <p class="eyebrow reveal">A oferta</p>
+      <h2 id="h-oferta" class="reveal" style="--d:.06s">Tudo o que você precisa para sair do improviso</h2>
+      <ul class="takes reveal" style="--d:.12s">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><strong>31 aulas em 6 módulos</strong>7h20 de conteúdo, de 9 a 19 minutos cada.</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><strong>5 planilhas editáveis</strong>Diagnóstico, salário fixo, colchão, calendário e preço.</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Versão para celular</strong>Para registrar gastos e conferir o caixa na rua.</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><strong>12 meses de acesso</strong>Sem mensalidade e com atualizações.</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Certificado e canal de dúvidas</strong>Resposta em até 2 dias úteis.</span></li>
+      </ul>
+      <figure class="mini-quote reveal" style="--d:.18s">
+        <blockquote>&ldquo;Eu comprei achando que ia abandonar na segunda semana. Não abandonei porque cada aula tem uma tarefa de 15 minutos.&rdquo;</blockquote>
+        <figcaption>Letícia Barros, fotógrafa de eventos (depoimento de exemplo)</figcaption>
+      </figure>
+    </div>
+
+    <div class="price-card reveal" style="--d:.1s" role="group" aria-label="Preço e condições">
+      <p class="pc-k">Turma 07 &middot; matrículas até 18 de janeiro de 2027</p>
+      <p class="pc-old"><span class="sr">Preço regular:</span><s>R$ 397</s></p>
+      <p class="pc-price"><span class="pc-cur">R$</span><span class="pc-val">297</span><span class="pc-vista">à vista</span></p>
+      <p class="pc-or">ou <strong>3x de R$ 99</strong> sem juros, no cartão. Também no Pix e no boleto.</p>
+      <a class="btn btn-lg btn-block" href="#oferta">Garantir minha vaga <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <p class="pc-fine">A data é fixa: depois dela o valor volta a R$ 397. Não há contagem regressiva nem vagas limitadas. Equivale a R$ 0,81 por dia dos 12 meses de acesso.</p>
+      <div class="guar">
+        <svg class="guar-seal" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="var(--lime)" stroke-width="2.5"/><circle cx="32" cy="32" r="23" fill="none" stroke="var(--lime)" stroke-width="1" stroke-dasharray="2 3"/><text x="32" y="36" text-anchor="middle" font-size="22" font-weight="800" fill="var(--lime)">7</text><text x="32" y="48" text-anchor="middle" font-size="8" font-weight="700" fill="var(--lime)">DIAS</text></svg>
+        <p><strong>Garantia incondicional de 7 dias.</strong> Não gostou, pede por e-mail e recebe 100% de volta, sem perguntas. É o mesmo prazo do direito de arrependimento do art. 49 do CDC.</p>
+      </div>
+      <p class="pc-demo">Demonstração: este botão não abre checkout.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div class="faq-head">
+      <p class="eyebrow reveal">Perguntas frequentes</p>
+      <h2 id="h-faq" class="reveal" style="--d:.06s">O que as pessoas perguntam antes de entrar</h2>
+      <p class="sub reveal" style="--d:.12s">Se a sua dúvida não está aqui, escreva para contato@caixaredondo.example (e-mail fictício).</p>
+    </div>
+    <div class="faqs">
+      <details class="q reveal" open><summary><span>Preciso entender de finanças ou de planilha?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Não. As planilhas já vêm montadas e as aulas mostram cada célula. Se você sabe somar numa calculadora, consegue acompanhar.</p></details>
+      <details class="q reveal"><summary><span>Serve para quem não tem CNPJ?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Sim. Os módulos 1, 2, 3, 5 e 6 funcionam para qualquer pessoa que recebe de forma irregular. O módulo 4 explica as diferenças entre MEI, autônomo e PJ, mas não substitui um contador.</p></details>
+      <details class="q reveal"><summary><span>Quanto tempo por semana eu preciso?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Para assistir, cerca de 2 horas por semana durante um mês. Depois, a rotina é de 20 minutos por semana.</p></details>
+      <details class="q reveal"><summary><span>O curso garante que vou ganhar mais?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Não, e desconfie de quem garante. O Caixa Redondo trata do dinheiro que já entra: como organizar, proteger e distribuir ao longo dos meses. O resultado depende da sua renda, dos seus gastos e da sua disciplina.</p></details>
+      <details class="q reveal"><summary><span>Tenho dívidas. Ainda assim adianta?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Adianta para enxergar o tamanho do problema e montar um plano de pagamento dentro do seu caixa. O curso não renegocia dívidas nem faz o papel de assessoria jurídica.</p></details>
+      <details class="q reveal"><summary><span>Como funciona a garantia de 7 dias?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Você tem 7 dias corridos a partir da compra para pedir o dinheiro de volta por e-mail, sem precisar explicar o motivo. O reembolso é integral e feito na mesma forma de pagamento.</p></details>
+      <details class="q reveal"><summary><span>Como é o acesso? Pago algo depois?</span><svg class="mod-ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>O pagamento é único. Você acessa por 12 meses, no computador ou no celular, e recebe as atualizações desse período. Não há mensalidade nem cobrança automática depois.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" aria-labelledby="h-final">
+  <div class="wrap final-in">
+    <h2 id="h-final" class="reveal">Comece pelo diagnóstico de 20 minutos.</h2>
+    <p class="reveal" style="--d:.06s">Na primeira semana você descobre seu pior, seu médio e seu melhor mês. O resto do curso parte desses três números.</p>
+    <a class="btn btn-dark btn-lg reveal" style="--d:.12s" href="#oferta">Quero entrar no Caixa Redondo <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <p class="final-note reveal" style="--d:.18s">R$ 297 à vista ou 3x de R$ 99 &middot; 7 dias de garantia</p>
+  </div>
+</section>
+
 </main>
 
-<footer class="site">
+<footer class="foot">
   <div class="wrap">
-    <p><b>Caixa Redondo</b> · conteúdo educacional, não é consultoria financeira individual.</p>
-    <p>Projeto de demonstração com produto e empresa fictícios. Preços, prazos e módulos são inventados.</p>
-    <p><a href="../">Voltar ao portfólio</a></p>
+    <div class="foot-top">
+      <a class="brand" href="#topo" aria-label="Caixa Redondo, voltar ao topo">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="var(--lime)"/></svg>
+        <span>Caixa Redondo</span>
+      </a>
+      <nav aria-label="Rodapé">
+        <a href="#metodo">Método</a><a href="#dentro">Dentro do curso</a><a href="#oferta">Preço</a><a href="#faq">Dúvidas</a>
+      </nav>
+    </div>
+    <p class="demo"><strong>Projeto de demonstração, produto fictício.</strong> A empresa, a instrutora, os depoimentos, o e-mail e os preços foram inventados para mostrar um modelo de página de vendas. Nenhuma compra é processada.</p>
+    <p class="legal">O Caixa Redondo é conteúdo educacional e não substitui orientação financeira, contábil ou jurídica personalizada. O curso não promete aumento de renda: os resultados variam conforme a situação e a dedicação de cada pessoa. Cálculos e valores das telas são exemplos.</p>
+    <p class="legal">Oficina Caixa Redondo Educação (empresa fictícia) &middot; contato@caixaredondo.example</p>
   </div>
 </footer>
 
-<div class="sticky"><span><b>Curso Caixa Redondo</b>12x de R$ 19,70</span><a class="btn btn-lime" href="#contato">Quero entrar</a></div>
-<script>
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').classList.add('show');this.reset();});
-</script>
+<div class="sticky" id="sticky">
+  <p><strong>R$ 297</strong><span>ou 3x de R$ 99</span></p>
+  <a class="btn" href="#oferta">Quero entrar</a>
+</div>
+
+<script src="app.js" defer></script>
 </body>
 </html>
