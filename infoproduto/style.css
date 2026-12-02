@@ -535,3 +535,5 @@ h2{font-size:clamp(2.3rem,4.6vw,4.2rem);line-height:1.1;letter-spacing:-.052em}h
 section[id] .eyebrow:has(+ h2){margin-bottom:8px}
 /* Closing the mobile menu must not change document height mid-scroll. */
 .mobile-nav::details-content{transition:none!important}
+
+.lesson-sample summary{cursor:pointer}.lesson-sample>div{padding:1rem 0}.lesson-sample h3{font-size:1.2rem}.lesson-sample p{margin:.65rem 0}.lesson-sample details summary{text-decoration:underline}

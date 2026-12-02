@@ -270,3 +270,7 @@ footer{background:#241218}.mcta{background:#351b25f0}
 /* Keep sticky section introduction aligned with the anchor offset. */
 .areas aside{top:87px}
 section[id] .eyebrow + h2{margin-top:-12px}
+
+.first-meeting{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2rem}
+.first-meeting li{border-top:1px solid var(--gold-d);padding-top:1rem}
+.first-meeting h3{font:500 1.6rem/1.2 var(--serif);margin-bottom:.65rem}
